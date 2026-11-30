@@ -1,0 +1,15 @@
+name: advent_2026
+version: "1.0.0"
+profile: advent_2026
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+vars:
+  # Real puzzle inputs and outputs (committed fixtures live in test_data/).
+  data_dir: data
+  out_dir: out
+
+clean-targets:
+  - "target"
+  - "dbt_packages"

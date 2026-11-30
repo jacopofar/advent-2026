@@ -1,0 +1,29 @@
+name: jaffle_shop
+
+profile: jaffle_shop
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  # Builds seeds into '<your_schema_name>_raw'
+  jaffle_shop:
+    +schema: raw
+
+models:
+  jaffle_shop:
+    # Disabled: dbt-oss (the Apache 2.0 distribution) does not include the
+    # static analysis engine, so this setting only emits a warning and skips.
+    # Note it is also not enough on its own: even with the full `dbt`
+    # distribution, the check runs only via `--static-analysis strict` on the
+    # command line. Re-enable if you switch to the full distribution.
+    # +static_analysis: strict
+    # Materialize staging models as views, and marts as tables
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
