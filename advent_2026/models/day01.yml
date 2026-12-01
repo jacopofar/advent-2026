@@ -8,17 +8,4 @@ models:
         data_tests: [unique, not_null]
 
   - name: day01
-    description: "Placeholder Day 1 logic: count the non-empty lines and sum the integers."
-
-unit_tests:
-  - name: day01_sums_the_numbers
-    model: day01
-    given:
-      - input: ref('parsed_day01')
-        rows:
-          - {line_no: 1, raw_line: "3"}
-          - {line_no: 2, raw_line: "1"}
-          - {line_no: 3, raw_line: "4"}
-    expect:
-      rows:
-        - {line_count: 3, total: 8}
+    description: "Product of the 3 most frequent and least frequent values in the input."

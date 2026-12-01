@@ -16,7 +16,7 @@ advent_2026:
   target: dev
   outputs:
     # In-memory database: no .duckdb file is created. Models are written
-    # to advent_2026/out/ as Parquet via the `external` materialization.
+    # to advent_2026/out/ as files (Parquet/JSON) via `materialized='external'`.
     dev:
       type: duckdb
       path: ':memory:'

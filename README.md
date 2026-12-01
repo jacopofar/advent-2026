@@ -29,4 +29,4 @@ processes text files from disk.
 
 ## State
 
-* day 01: will see
+* day 01: done. Query is quite ugly and dbt tests do NOT like duckdb PIVOT. But I do so test was changed
