@@ -30,3 +30,4 @@ processes text files from disk.
 ## State
 
 * day 01: done. Query is quite ugly and dbt tests do NOT like duckdb PIVOT. But I do so test was changed
+* day 02: done part 1. Took some effort with recursive with, part 2 not started yet
