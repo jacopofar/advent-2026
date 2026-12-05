@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: parsed_day02
+    description: "A list of letters between these: roygbv"
+    columns:
+      - name: char_no
+        data_tests: [unique, not_null]
+      - name: c
+
+  - name: day02
+    description: "..."

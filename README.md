@@ -31,3 +31,5 @@ processes text files from disk.
 
 * day 01: done. Query is quite ugly and dbt tests do NOT like duckdb PIVOT. But I do so test was changed
 * day 02: done part 1. Took some effort with recursive with, part 2 not started yet
+* day 03: I regret trying in SQL, so switched to Python :) part 1 done easily, no time for part 2
+* day 04: easily done part 1 and 2 in python
