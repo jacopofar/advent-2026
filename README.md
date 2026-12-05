@@ -1,6 +1,6 @@
 # Advent 2026
 
-This is my solution to the Advent of Code 2026, as a dbt 2.0 + DuckDB project.
+This is my solution to the Advent of Code 2026, as a dbt 2.0 + DuckDB project (well, initially, then I switched to Pyhton lol).
 
 Sadly at the moment it's [not yet DuckDB 2.0](https://github.com/dbt-labs/dbt/issues/16897), dbt
 currently pins DuckDB 1.5.4, but I expect 2.0 to land in a release soon.
